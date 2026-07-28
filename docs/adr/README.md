@@ -6,3 +6,4 @@ This directory contains all architectural decisions made throughout the RevenueL
 
 | ADR | Title | Status |
 |-----|-------|--------|
+| [0001](0001-use-feature-first-architecture.md) | Use Feature-First Architecture | Accepted |

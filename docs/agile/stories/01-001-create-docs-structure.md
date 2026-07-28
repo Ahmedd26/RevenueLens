@@ -12,9 +12,15 @@ Establish the project's documentation directory structure.
 - [x] Create `agile/`
 - [x] Create `api/`
 - [x] Create `architecture/`
-- [x] Create `roadmap/`
+- [x] Create `docs/agile/roadmap.md`
 - [x] Create `setup/`
 - [x] Track empty folders with `.gitkeep`
 
 ## Notes
 Created the initial documentation structure for the repository.
+
+## Correction
+
+The original acceptance criterion referred to a `roadmap/` directory. The
+canonical roadmap is `docs/agile/roadmap.md`; no separate `docs/roadmap/`
+directory is part of the documentation structure.

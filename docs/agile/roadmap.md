@@ -1,39 +1,34 @@
 # Project Roadmap
 
-## Phase 0 — Foundation
-- [x] Establish documentation structure
-- [x] Establish Agile documentation
-- [ ] Create architecture documentation
-- [ ] Create setup documentation
-- [ ] Create AI instructions
+## Phase 1 — Project Bootstrap
 
-## Phase 1 — Tooling
-- [ ] Configure shadcn/ui
-- [ ] Configure next-themes
-- [ ] Configure Jest
-- [ ] Configure React Testing Library
-- [ ] Configure Cypress
-- [ ] Configure GitHub Actions
+- Establish the development environment
+- Configure tooling and testing
+- Define project architecture
+- Prepare the application foundation
 
-## Phase 2 — Architecture
-- [ ] Configure folder structure
-- [ ] Configure React Query
-- [ ] Configure application providers
-- [ ] Configure authentication
-- [ ] Configure layouts
+## Phase 2 — Core Platform
 
-## Phase 3 — Features
-- [ ] Dashboard
-- [ ] Sales Analytics
-- [ ] Revenue Analytics
-- [ ] Inventory Management
-- [ ] Low Stock Alerts
-- [ ] Expiry Alerts
-- [ ] Returns
-- [ ] Reports
+- Authentication
+- Application shell
+- Shared layouts
+- Dashboard foundation
 
-## Phase 4 — Release
-- [ ] Production readiness
-- [ ] CI/CD improvements
-- [ ] Performance optimization
-- [ ] Documentation review
+## Phase 3 — Analytics
+
+- Sales Analytics
+- Revenue Analytics
+- Reports
+
+## Phase 4 — Inventory
+
+- Inventory Management
+- Low Stock Alerts
+- Expiry Alerts
+- Returns
+
+## Phase 5 — Production
+
+- Performance optimization
+- CI/CD improvements
+- Production readiness
