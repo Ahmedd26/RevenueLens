@@ -5,7 +5,7 @@
 - [x] Initialize Next.js project
 - [x] Establish project documentation
 - [x] Configure shadcn/ui
-- [ ] Configure next-themes
+- [x] Configure next-themes
 - [ ] Configure Jest
 - [ ] Configure React Testing Library
 - [ ] Configure Cypress
